@@ -1,0 +1,1374 @@
+* {
+    font-family: vazirmatn;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+/* //// SECTION 1 ////*/
+.header-part {
+    box-shadow: 0 0 5px 5px rgb(31, 30, 30);
+}
+
+.brand-logo {
+    width: 130px;
+    cursor: pointer;
+}
+
+@media (min-width: 768px) {
+    .brand-logo {
+        width: 160px;
+    }
+}
+
+
+.primary-navigation {
+    margin-left: 130px;
+}
+
+.primary-navigation a {
+    color: rgb(186, 188, 192);
+    font-size: 14px;
+    font-weight: 600;
+    font-family: vazirmatn;
+    text-decoration: none;
+}
+
+@media (min-width: 992px) {
+    .primary-navigation a {
+        font-size: 15px;
+    }
+}
+
+
+.search-button {
+    width: 40px;
+    height: 40px;
+    color: rgb(224, 224, 224);
+    background-color: rgb(61, 60, 60);
+    cursor: pointer;
+}
+
+@media (min-width: 992px) {
+    .search-button {
+        width: 40px;
+        height: 40px;
+        margin-left: 40px;
+    }
+}
+
+/* ========================================
+   MAIN
+======================================== */
+
+
+/* //// SECTION 2 ////*/
+.hero-section {
+    height: 670px;
+}
+
+@media (min-width: 992px) {
+    .hero-section {
+        height: 630px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .hero-section {
+        height: 670px;
+    }
+}
+
+
+@media (min-width: 576px) {
+    .hero-layout {
+        width: 100%;
+        flex-direction: row-reverse;
+        margin-top: -80px;
+        padding: 40px;
+    }
+}
+
+@media (min-width: 768px) {
+    .hero-layout {
+        width: 100%;
+        flex-direction: row-reverse;
+        transform: translateY(190px);
+    }
+}
+
+.hero-slider {
+    position: relative;
+    height: 470px;
+}
+
+.hero-slide {
+    position: absolute;
+    width: 400px;
+    object-fit: contain;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+
+}
+
+.hero-slide.active {
+    opacity: 1;
+}
+
+@media (min-width: 576px) {
+    .hero-slide {
+        width: 270px;
+    }
+}
+
+@media (min-width: 768px) {
+    .hero-slide {
+        width: 100%;
+        margin-top: -70px;
+        margin-left: 80px;
+    }
+
+    .hero-slider {
+        width: 80%;
+    }
+}
+
+.hero-content h2 {
+    color: rgb(132, 133, 134);
+    font-weight: 600;
+    font-size: 25px;
+    font-family: vazirmatn;
+}
+
+.hero-content p {
+    color: rgb(178, 179, 180);
+    font-weight: 600;
+    font-size: 13px;
+    font-family: vazirmatn;
+}
+
+@media (min-width: 576px) {
+    .hero-content {
+        margin-top: -80px;
+    }
+}
+
+@media (min-width: 768px) {
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h2 {
+        font-size: 26px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+}
+
+@media (min-width: 992px) {
+    .hero-content h2 {
+        font-size: 37px;
+        margin-bottom: 30px;
+    }
+
+    .hero-content p {
+        font-size: 17px;
+        font-weight: 400;
+    }
+}
+
+.download-button {
+    background-color: rgb(29, 140, 252);
+    width: 250px;
+    height: 45px;
+    border: none;
+}
+
+.download-button:hover {
+    background-color: rgb(15, 106, 197);
+}
+
+@media (min-width: 992px) {
+    .download-button {
+        width: 270px;
+        height: 62px;
+    }
+}
+
+.download-icon {
+    fill: white;
+    width: 20px;
+    animation: floating 2s ease-in-out infinite;
+}
+
+.download-button h6 {
+    color: rgb(178, 179, 180);
+    font-weight: 600;
+    font-size: 18px;
+    font-family: vazirmatn;
+}
+
+@media (min-width: 992px) {
+    .download-button h6 {
+        font-size: 20px;
+    }
+}
+
+.install-guide-link h6 {
+    color: rgb(178, 179, 180);
+    font-weight: 600;
+    font-size: 12px;
+    font-family: vazirmatn;
+}
+
+@keyframes floating {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.icon {
+    animation: floating 2s ease-in-out infinite;
+}
+
+
+/* //// SECTION 3 ////*/
+.stats-section {
+    height: 300px;
+}
+
+@media (min-width: 576px) {
+    .stats-section {
+        height: 360px;
+
+    }
+}
+
+@media (min-width: 768px) {
+    .stats-section {
+        height: 280px;
+    }
+}
+
+
+@media (min-width: 992px) {
+    .stats-section {
+        height: 350px;
+    }
+}
+
+.stats-layout-mobile {
+    transform: translateY(-15px);
+}
+
+.stats-column-primary div {
+    border: 1px solid rgb(74, 74, 77);
+    height: 100px;
+    border-radius: 12px;
+}
+
+.stats-column-primary div:nth-of-type(2) {
+    border: transparent;
+}
+
+.stats-column-primary div>img {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.stats-column-primary h6 {
+    color: rgb(178, 179, 180);
+    position: absolute;
+    font-size: 18px;
+    font-weight: 700;
+    bottom: 28px;
+    right: 8px;
+}
+
+.stats-column-primary p {
+    color: rgb(178, 179, 180);
+    font-size: 13px;
+    font-weight: 500;
+    position: absolute;
+    bottom: 0;
+    right: 8px;
+}
+
+.stats-column-secondary div {
+    border: transparent;
+    height: 100px;
+    border-radius: 10px;
+}
+
+.stats-column-secondary div:nth-of-type(2) {
+    border: 1px solid rgb(74, 74, 77);
+}
+
+.stats-column-secondary div>img {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.stats-column-secondary h6 {
+    color: rgb(178, 179, 180);
+    position: absolute;
+    font-size: 18px;
+    font-weight: 700;
+    bottom: 28px;
+    right: 8px;
+}
+
+.stats-column-secondary p {
+    color: rgb(178, 179, 180);
+    font-size: 13px;
+    font-weight: 500;
+    position: absolute;
+    bottom: 0;
+    right: 8px;
+}
+
+@media (min-width: 576px) {
+    .stats-layout-mobile {
+        transform: translateY(40px);
+    }
+}
+
+
+@media (min-width: 992px) {
+    .stats-group-primary div>img {
+        width: 55px !important;
+        height: 55px !important;
+        position: absolute !important;
+        top: 30px !important;
+        left: 20px !important;
+    }
+
+    .stats-group-secondary div>img {
+        width: 55px !important;
+        height: 55px !important;
+        position: absolute !important;
+        top: 30px !important;
+        left: 20px !important;
+    }
+}
+
+.stats-group-primary div {
+    border: 1px solid rgb(74, 74, 77);
+    width: 300px;
+    height: 100px;
+    border-radius: 12px;
+}
+
+.stats-group-primary div:nth-of-type(2) {
+    border: transparent;
+}
+
+.stats-group-primary div>img {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+
+.stats-group-primary h6 {
+    color: rgb(178, 179, 180);
+    position: absolute;
+    font-size: 18px;
+    font-weight: 700;
+    bottom: 28px;
+    right: 8px;
+}
+
+.stats-group-primary p {
+    color: rgb(178, 179, 180);
+    font-size: 13px;
+    font-weight: 500;
+    position: absolute;
+    bottom: 0;
+    right: 8px;
+}
+
+.stats-group-secondary div {
+    border: transparent;
+    height: 100px;
+    border-radius: 10px;
+}
+
+.stats-group-secondary div:nth-of-type(2) {
+    border: 1px solid rgb(74, 74, 77);
+}
+
+.stats-group-secondary div>img {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.stats-group-secondary h6 {
+    color: rgb(178, 179, 180);
+    position: absolute;
+    font-size: 18px;
+    font-weight: 700;
+    bottom: 28px;
+    right: 8px;
+}
+
+.stats-group-secondary p {
+    color: rgb(178, 179, 180);
+    font-size: 13px;
+    font-weight: 500;
+    position: absolute;
+    bottom: 0;
+    right: 8px;
+}
+
+@media (min-width: 992px) {
+    .stats-group-secondary h6 {
+        font-size: 27px;
+    }
+
+    .stats-group-primary h6 {
+        font-size: 27px;
+    }
+
+    .stats-group-primary div {
+        border-radius: 20px;
+        height: 117px;
+    }
+
+    .stats-group-secondary div {
+        border-radius: 20px;
+        height: 117px;
+    }
+
+    .stats-group-primary p {
+        font-size: 16px;
+    }
+
+    .stats-group-secondary p {
+        font-size: 16px;
+    }
+
+    .stats-group-primary {
+        padding: 25px;
+    }
+
+    .stats-group-primary h6 {
+        position: absolute;
+        bottom: 40px;
+        right: 20px
+    }
+
+    .stats-group-secondary h6 {
+        position: absolute;
+        bottom: 40px;
+        right: 20px
+    }
+
+    .stats-group-primary p {
+        position: absolute;
+        bottom: 10px;
+        right: 20px
+    }
+
+    .stats-group-secondary p {
+        position: absolute;
+        bottom: 10px;
+        right: 20px
+    }
+
+    .stats-group-primary img {
+        width: 40px;
+        height: 40px;
+        position: absolute;
+        left: 30px;
+        top: 40px;
+    }
+
+    .stats-group-secondary img {
+        width: 40px;
+        height: 40px;
+        position: absolute;
+        left: 30px;
+        top: 40px;
+    }
+}
+
+
+/* //// SECTION 4 ////*/
+.features-section {
+    background-color: #102540;
+    height: 650px !important;
+}
+
+@media (min-width: 576px) {
+    .features-section {
+        height: 580px !important;
+    }
+}
+
+
+@media (min-width: 768px) {
+    .features-section {
+
+        height: 490px !important;
+    }
+}
+
+@media (min-width: 992px) {
+    .features-section {
+        height: 500px !important;
+    }
+}
+
+@media (min-width: 1200px) {
+    .features-section {
+
+        height: 530px;
+    }
+}
+
+.features-layout {
+    transform: translateY(30px);
+}
+
+.features-layout h6,
+h4,
+p {
+    color: rgb(224, 224, 224);
+}
+
+.features-layout h6 {
+    font-size: 13px;
+    line-height: 17px;
+}
+
+.features-layout h4 {
+    font-size: 19px;
+    line-height: 30px;
+}
+
+.features-layout p {
+    font-size: 14px;
+    line-height: 30px;
+}
+
+@media (min-width: 768px) {
+    .features-intro p {
+        max-width: 460px;
+        font-size: 14px;
+        margin: auto
+    }
+}
+
+@media (min-width: 992px) {
+    .features-layout {
+        width: 100%;
+        transform: translateY(60px);
+    }
+
+    .features-intro {
+        width: 70%;
+        float: right;
+    }
+
+    .features-intro h6 {
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    .features-intro h4 {
+        font-size: 26px;
+        margin-bottom: 20px;
+        margin-top: 10px
+    }
+
+    .features-intro p {
+        position: absolute;
+        top: 90px;
+        right: 0px;
+        max-width: 330px;
+        font-size: 16px;
+        line-height: 2;
+    }
+
+    .features-list-desktop {
+        width: 30%;
+        float: right;
+    }
+
+    .feature-icon {
+        width: 65px !important;
+        height: 65px !important;
+        border-radius: 20px !important;
+    }
+
+    .feature-title {
+        font-size: 59px;
+        margin-bottom: 10px;
+    }
+
+    .feature-description {
+        font-size: 54px;
+    }
+
+    .feature-copy h6 {
+        font-size: 18px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .feature-copy p {
+        font-size: 14px !important;
+    }
+}
+
+.feature-icon {
+    width: 56px;
+    height: 56px;
+    background-color: rgb(24, 56, 94);
+    border-radius: 10px;
+}
+
+.feature-copy h6 {
+    font-size: 15px;
+    font-weight: 700;
+    color: rgb(224, 224, 224);
+}
+
+.feature-copy p {
+    transform: translateY(-3px);
+    line-height: 22px;
+    font-size: 13px;
+    color: rgb(191, 191, 191)
+}
+
+@media (min-width: 768px) {
+    .feature-copy p {
+        font-size: 12px;
+        width: 90%;
+    }
+}
+
+
+/* //// SECTION 5 ////*/
+.categories-section {
+    height: 650px;
+}
+
+@media (min-width: 576px) {
+    .categories-section {
+        height: 660px;
+
+    }
+}
+
+
+@media (min-width: 768px) {
+    .categories-section {
+        height: 490px;
+        ;
+    }
+}
+
+@media (min-width: 992px) {
+    .categories-section {
+        height: 620px;
+    }
+}
+
+.categories-section h3 {
+    transform: translateY(40px);
+    font-size: 19px;
+    margin-bottom: 72px;
+    color: rgb(224, 224, 224);
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.category-card-games,
+.category-card-apps,
+.category-card-movies,
+.category-card-editing,
+.category-card-tools,
+.category-card-other {
+    width: 100%;
+    border-radius: 15px;
+    height: 155px;
+    cursor: pointer;
+}
+
+.category-card-games {
+    border: 2px solid #ffa3a3;
+}
+
+.category-card-apps {
+    border: 2px solid #ffd5a6;
+}
+
+.category-card-movies {
+    border: 2px solid #9cf7aa;
+}
+
+.category-card-editing {
+    border: 2px solid #aca6ff;
+}
+
+.category-card-tools {
+    border: 2px solid #8cc0ff;
+}
+
+.category-card-other {
+    border: 2px solid #ffabf9;
+}
+
+.category-card-games img,
+.category-card-apps img,
+.category-card-movies img,
+.category-card-editing img,
+.category-card-tools img,
+.category-card-other img {
+    width: 70px;
+    height: 47px;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+
+.category-card-games h6,
+.category-card-apps h6,
+.category-card-movies h6,
+.category-card-editing h6,
+.category-card-tools h6,
+.category-card-other h6 {
+    color: rgb(224, 224, 224);
+    font-size: 16px;
+    font-weight: 700;
+    position: absolute;
+    top: 13px;
+    right: 10px;
+}
+
+.category-card-games span,
+.category-card-apps span,
+.category-card-movies span,
+.category-card-editing span,
+.category-card-tools span,
+.category-card-other span {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+}
+
+.category-card-games span {
+    background-color: #ffa3a3;
+}
+
+.category-card-apps span {
+    background-color: #ffd5a6;
+}
+
+.category-card-movies span {
+    background-color: #9cf7aa;
+}
+
+.category-card-editing span {
+    background-color: #aca6ff;
+}
+
+.category-card-tools span {
+    background-color: #8cc0ff;
+}
+
+.category-card-other span {
+    background-color: #ffabf9;
+}
+
+.category-card-games svg,
+.category-card-apps svg,
+.category-card-movies svg,
+.category-card-editing svg,
+.category-card-tools svg,
+.category-card-other svg {
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    bottom: 5px;
+    left: 5px;
+}
+
+@media (min-width: 768px) {
+    .categories-layout-desktop {
+        transform: translateY(-20px);
+    }
+
+    .category-card-games,
+    .category-card-apps,
+    .category-card-movies,
+    .category-card-editing,
+    .category-card-tools,
+    .category-card-other {
+        width: 95%;
+    }
+
+    .category-card-games span {
+        background-color: #ffa3a3;
+    }
+
+    .category-card-apps span {
+        background-color: #8cc0ff;
+    }
+
+    .category-card-movies span {
+        background-color: #aca6ff;
+    }
+
+    .category-card-editing span {
+        background-color: #9cf7aa;
+    }
+
+    .category-card-tools span {
+        background-color: #ffd5a6;
+    }
+
+    .category-card-other span {
+        background-color: #ffabf9;
+    }
+
+    .category-card-games {
+        border: 1px solid #ffa3a3;
+    }
+
+    .category-card-apps {
+        border: 1px solid #8cc0ff;
+    }
+
+    .category-card-movies {
+        border: 1px solid #aca6ff;
+    }
+
+    .category-card-editing {
+        border: 1px solid #9cf7aa;
+    }
+
+    .category-card-tools {
+        border: 1px solid #ffd5a6;
+    }
+
+    .category-card-other {
+        border: 1px solid #ffabf9;
+    }
+}
+
+@media (min-width: 992px) {
+    .categories-section h3 {
+        transform: translateY(60px);
+        font-size: 28px;
+        margin-bottom: 110px;
+        color: rgb(224, 224, 224);
+        font-weight: 700;
+    }
+
+    .category-card-games img,
+    .category-card-apps img,
+    .category-card-movies img,
+    .category-card-editing img,
+    .category-card-tools img,
+    .category-card-other img {
+        width: 122px;
+        height: 82px;
+    }
+
+    .category-card-games,
+    .category-card-apps,
+    .category-card-movies,
+    .category-card-editing,
+    .category-card-tools,
+    .category-card-other {
+        width: 90%;
+        height: 190px;
+    }
+
+    .category-card-games h6,
+    .category-card-apps h6,
+    .category-card-movies h6,
+    .category-card-editing h6,
+    .category-card-tools h6,
+    .category-card-other h6 {
+        font-size: 20px;
+        margin-bottom: 45px;
+        font-weight: bold;
+    }
+
+    .category-card-games svg,
+    .category-card-apps svg,
+    .category-card-movies svg,
+    .category-card-editing svg,
+    .category-card-tools svg,
+    .category-card-other svg {
+        width: 50px;
+        height: 50px;
+        position: absolute;
+        bottom: 5px;
+        left: 5px;
+    }
+
+    .category-card-games span,
+    .category-card-apps span,
+    .category-card-movies span,
+    .category-card-editing span,
+    .category-card-tools span,
+    .category-card-other span {
+        width: 60px;
+        height: 60px;
+        position: absolute;
+        bottom: 10px;
+        left: 10px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .category-column {
+        gap: 1px;
+    }
+
+    .category-card-games,
+    .category-card-apps,
+    .category-card-movies,
+    .category-card-editing,
+    .category-card-tools,
+    .category-card-other {
+        width: 95%;
+    }
+}
+
+
+/* //// SECTION 6 ////*/
+.apps-section {
+    height: 570px;
+}
+
+
+
+@media (min-width: 768px) {
+    .apps-section {
+        height: 300px;
+    }
+
+    .apps-showcase {
+        width: 90%;
+    }
+
+    .app-card-primary,
+    .app-card-secondary,
+    .app-card-tertiary {
+        width: 40%;
+        height: 220px !important;
+        border-radius: 14px !important;
+    }
+
+    .app-artwork-secondary,
+    .app-artwork-tertiary,
+    .app-artwork-primary {
+        width: 145px;
+        height: 145px;
+        position: absolute;
+        bottom: 10px;
+        right: 0px;
+    }
+
+    .app-card-arrow {
+        width: 30px;
+        height: 30px;
+        position: absolute;
+        bottom: 10px;
+        left: 20px;
+    }
+}
+
+@media (min-width: 992px) {
+    .apps-section {
+        height: 300px;
+    }
+
+    .apps-showcase {
+        width: 90%;
+    }
+
+    .app-card-primary,
+    .app-card-secondary,
+    .app-card-tertiary {
+        width: 100%;
+        height: 180px !important;
+        border-radius: 14px !important;
+    }
+
+    .app-artwork-secondary,
+    .app-artwork-tertiary,
+    .app-artwork-primary {
+        width: 145px;
+        height: 145px;
+        position: absolute;
+        bottom: 25px;
+        right: 25px;
+    }
+
+    .app-card-arrow {
+        width: 30px;
+        height: 30px;
+        position: absolute;
+        bottom: 10px;
+        left: 20px;
+    }
+}
+
+.app-card-primary {
+    background-color: #163459;
+    height: 150px;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.app-card-primary svg {
+    fill: rgb(146, 193, 242);
+}
+
+.app-card-primary h5 {
+    color: rgb(146, 193, 242);
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.app-card-arrow {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    bottom: 10px;
+    left: 20px;
+}
+
+.app-card-secondary {
+    background-color: rgb(76, 19, 19);
+    height: 150px;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.app-card-secondary svg {
+    fill: rgb(242, 170, 170);
+}
+
+.app-card-secondary h5 {
+    color: rgb(242, 170, 170);
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.app-card-tertiary {
+    background-color: rgb(89, 77, 27);
+    height: 150px;
+    width: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.app-card-tertiary svg {
+    fill: rgb(242, 231, 182);
+}
+
+.app-card-tertiary h5 {
+    color: rgb(242, 231, 182);
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+
+/* //// SECTION 7 ////*/
+.tv-section {
+    background-color: #102540;
+    height: 300px;
+}
+
+@media (min-width: 576px) {
+    .tv-section {
+
+        height: 250px;
+    }
+}
+
+
+@media (min-width: 768px) {
+    .tv-section {
+        height: 240px;
+    }
+}
+
+@media (min-width: 992px) {
+    .tv-section {
+        height: 250px;
+    }
+}
+
+.tv-content {
+    padding-top: 50px;
+}
+
+.tv-content h3 {
+    font-size: 25px;
+    font-weight: 500;
+    color: rgb(224, 224, 224);
+    margin-bottom: 15px;
+}
+
+.tv-content p {
+    color: rgb(221, 221, 221);
+    font-size: 17px;
+}
+
+.tv-content a {
+    background-color: rgb(29, 140, 252);
+    height: 47px;
+    border-radius: 22px;
+    flex: 0 0 220px;
+}
+
+.tv-platform-links h5 {
+    padding-top: 5px;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.tv-platform-links a:last-of-type {
+    background-color: #163459;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+
+/* //// SECTION 8 ////*/
+.site-footer {
+    background-color: rgb(54, 54, 56);
+    height: 1015px;
+}
+
+@media (min-width: 568px) {
+    .site-footer {
+        height: 930px !important;
+    }
+}
+
+.footer-intro {
+    padding-top: 33px;
+}
+
+.footer-intro h6 {
+    color: rgb(221, 221, 221);
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.footer-intro p {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 300;
+    margin-bottom: 50px;
+    word-spacing: 2px;
+}
+
+.footer-divider {
+    width: 100%;
+    height: 0.5px;
+    background-color: rgb(104, 104, 100);
+}
+
+.footer-links h6 {
+    font-weight: 400;
+    color: rgb(221, 221, 221);
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.footer-links h6:hover {
+    color: white;
+}
+
+.contact-details p:nth-of-type(1) {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.social-links a {
+    width: 45px;
+    height: 45px;
+}
+
+.footer-badges img {
+    width: 120px;
+    height: 120px;
+}
+
+
+/* //// SECTION 9 ////*/
+.mobile-bottom-navigation {
+    height: 100px;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    border-radius: 20px;
+    transform: translateY(30px);
+    box-shadow: 0 0 5px 5px rgb(31, 30, 30);
+}
+
+.mobile-bottom-navigation a {
+    width: 20%;
+    height: 80%;
+    text-decoration: none;
+}
+
+.mobile-bottom-navigation h5,
+i {
+    color: rgb(191, 191, 191);
+}
+
+.mobile-bottom-navigation h5 {
+    font-size: 12px;
+}
+
+.mobile-bottom-navigation i {
+    font-size: 14px;
+}
+
+@media (min-width: 568px) {
+    .footer-contact {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .footer-badges {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .social-links {
+        text-align: start !important;
+        width: 250px;
+    }
+
+    .contact-details,
+    .footer-badges {
+        width: 50%;
+        text-align: start !important;
+    }
+
+}
+
+
+.svg-co {
+    position: relative;
+}
+
+.svg-co svg {
+    position: absolute;
+    left: px;
+    bottom: px;
+    width: 25px;
+    height: 25px;
+}
+
+
+@media (min-width: 590px) {
+    .footer-badges {
+        display: flex;
+        flex-direction: row;
+    }
+
+}
+
+@media (min-width: 568px) {
+    .site-footer {
+        height: 830px;
+    }
+}
+
+
+@media (min-width: 768px) {
+    .site-footer {
+        height: 850px !important;
+    }
+}
+
+@media (min-width: 992px) {
+    .site-footer {
+        height: 650px !important;
+    }
+
+    .footer-desktop-layout {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .footer-links,
+    .contact-details,
+    .footer-badges {
+        width: 100%;
+    }
+}
+
+
+
+
+.mobile-bottom svg {
+    width: 50px;
+    height: 50px;
+    transform: translateY(-15px);
+
+
+}
+
+
+.mobile-bottom h5 {
+    font-size: 13px;
+    transform: translateY(-15px);
+}
