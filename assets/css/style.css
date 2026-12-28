@@ -122,6 +122,12 @@ body {
     opacity: 1;
 }
 
+
+.hero-slide {
+    width: 370px;
+}
+
+
 @media (min-width: 576px) {
     .hero-slide {
         width: 270px;
@@ -537,7 +543,6 @@ body {
 
 @media (min-width: 768px) {
     .features-section {
-
         height: 490px !important;
     }
 }
@@ -594,6 +599,7 @@ p {
         transform: translateY(60px);
     }
 
+
     .features-intro {
         width: 70%;
         float: right;
@@ -627,8 +633,16 @@ p {
     .feature-icon {
         width: 65px !important;
         height: 65px !important;
-        border-radius: 20px !important;
+        border-radius: 20px;
     }
+
+    .feature-icon-frame {
+        width: 85px !important;
+        height: 120px !important;
+        border-radius: 20px;
+
+    }
+
 
     .feature-title {
         font-size: 59px;
@@ -649,12 +663,36 @@ p {
     }
 }
 
+
+
+
 .feature-icon {
-    width: 56px;
-    height: 56px;
+    width: 60px !important;
+    min-width: 60px;
+    max-width: 60px;
+    height: 60px !important;
+    flex-shrink: 0;
     background-color: rgb(24, 56, 94);
     border-radius: 10px;
 }
+
+
+
+
+.feature-icon img {
+    width: 40px !important;
+    height: 40px !important;
+    object-fit: contain;
+}
+
+
+@media (min-width: 768px) {
+    .feature-icon-frame {
+        width: 70px !important;
+        height: 70px !important;
+    }
+}
+
 
 .feature-copy h6 {
     font-size: 15px;
@@ -1170,8 +1208,8 @@ p {
 .tv-content a {
     background-color: rgb(29, 140, 252);
     height: 47px;
+    width: 220px;
     border-radius: 22px;
-    flex: 0 0 220px;
 }
 
 .tv-platform-links h5 {
@@ -1193,7 +1231,7 @@ p {
 /* //// SECTION 8 ////*/
 .site-footer {
     background-color: rgb(54, 54, 56);
-    height: 1015px;
+    height: 1050px;
 }
 
 @media (min-width: 568px) {
