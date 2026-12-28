@@ -1309,7 +1309,7 @@ i {
 }
 
 .mobile-bottom-navigation h5 {
-    font-size: 12px;
+    font-size: 12px !important;
 }
 
 .mobile-bottom-navigation i {
