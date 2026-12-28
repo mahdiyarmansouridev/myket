@@ -2,12 +2,6 @@
     font-family: vazirmatn;
 }
 
-html,
-body {
-    max-width: 100%;
-    overflow-x: hidden;
-}
-
 /* ========================================
    HEADER
 ======================================== */
@@ -124,7 +118,8 @@ body {
 
 
 .hero-slide {
-    width: 370px;
+    width: 350px;
+    margin-top: 50px;
 }
 
 
@@ -1231,7 +1226,7 @@ p {
 /* //// SECTION 8 ////*/
 .site-footer {
     background-color: rgb(54, 54, 56);
-    height: 1050px;
+    height: 1100px;
 }
 
 @media (min-width: 568px) {
