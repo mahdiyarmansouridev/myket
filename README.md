@@ -8,3 +8,6 @@
 - Technologies Used - HTML5, CSS3, Bootstrap 5
 - Role - Frontend Developer
 - Project Type - Personal Project
+
+
+- Repository Status - Active Development
